@@ -1,0 +1,26 @@
+@model BeFit_regular_MVC.Models.WorkoutExercise
+
+<h2>Szczegóły ćwiczenia</h2>
+
+<div class="mb-3">
+    <strong>Ćwiczenie:</strong> @Model.ExerciseType?.Name
+</div>
+
+<div class="mb-3">
+    <strong>Sesja:</strong> @Model.WorkoutSession?.Date.ToShortDateString()
+</div>
+
+<div class="mb-3">
+    <strong>Liczba powtórzeń:</strong> @Model.Repetitions
+</div>
+
+@if (!string.IsNullOrEmpty(Model.Notes))
+{
+    <div class="mb-3">
+        <strong>Uwagi:</strong> @Model.Notes
+    </div>
+}
+
+<a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-warning">Edytuj</a>
+<a asp-action="Index" class="btn btn-secondary">Powrót do listy</a>
+<a asp-action="Delete" asp-route-id="@Model.Id" class="btn btn-danger">Usuń</a>

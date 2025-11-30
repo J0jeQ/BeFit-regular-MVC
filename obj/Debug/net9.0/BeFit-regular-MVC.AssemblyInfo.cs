@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BeFit-regular-MVC")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e6da4c9609a326f9cc67f5e8e68eacb294af3182")]
 [assembly: System.Reflection.AssemblyProductAttribute("BeFit-regular-MVC")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BeFit-regular-MVC")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

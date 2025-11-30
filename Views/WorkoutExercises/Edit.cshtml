@@ -1,0 +1,39 @@
+@model BeFit_regular_MVC.Models.WorkoutExercise
+
+<h2>Edytuj ćwiczenie</h2>
+
+<form asp-action="Edit" method="post">
+    <input type="hidden" asp-for="Id" />
+
+    <div class="form-group mb-3">
+        <label asp-for="ExerciseTypeId"></label>
+        <select asp-for="ExerciseTypeId" class="form-control"
+                asp-items="@(ViewData["ExerciseTypeId"] as SelectList)"></select>
+        <span asp-validation-for="ExerciseTypeId" class="text-danger"></span>
+    </div>
+
+    <div class="form-group mb-3">
+        <label asp-for="WorkoutSessionId"></label>
+        <select asp-for="WorkoutSessionId" class="form-control"
+                asp-items="@(ViewData["WorkoutSessionId"] as SelectList)"></select>
+        <span asp-validation-for="WorkoutSessionId" class="text-danger"></span>
+    </div>
+
+    <div class="form-group mb-3">
+        <label asp-for="Repetitions"></label>
+        <input asp-for="Repetitions" class="form-control" />
+        <span asp-validation-for="Repetitions" class="text-danger"></span>
+    </div>
+
+    <div class="form-group mb-3">
+        <label asp-for="Notes"></label>
+        <textarea asp-for="Notes" class="form-control"></textarea>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Zapisz</button>
+    <a asp-action="Index" class="btn btn-secondary">Anuluj</a>
+</form>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

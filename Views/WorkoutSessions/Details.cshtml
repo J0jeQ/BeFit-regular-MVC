@@ -1,0 +1,28 @@
+@model BeFit_regular_MVC.Models.WorkoutSession
+
+<h2>Szczegóły sesji</h2>
+
+<p><strong>Data:</strong> @Model.Date.ToShortDateString()</p>
+
+<h4>Ćwiczenia:</h4>
+<table class="table">
+    <thead>
+    <tr>
+        <th>Ćwiczenie</th>
+        <th>Powtórzenia</th>
+        <th>Uwagi</th>
+    </tr>
+    </thead>
+    <tbody>
+    @foreach (var e in Model.Exercises)
+    {
+        <tr>
+            <td>@e.ExerciseType?.Name</td>
+            <td>@e.Repetitions</td>
+            <td>@e.Notes</td>
+        </tr>
+    }
+    </tbody>
+</table>
+
+<a asp-action="Index" class="btn btn-secondary">Powrót do listy</a>

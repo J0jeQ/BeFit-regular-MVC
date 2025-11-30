@@ -1,0 +1,14 @@
+@model BeFit_regular_MVC.Models.ExerciseType
+
+<h2>Szczegóły typu ćwiczenia</h2>
+
+<div class="mb-3">
+    <strong>Nazwa ćwiczenia:</strong> @Model.Name
+</div>
+<div class="mb-3">
+    <strong>Opis:</strong> @Model.Description
+</div>
+
+<a asp-action="Index" class="btn btn-secondary">Powrót do listy</a>
+<a asp-action="Edit" asp-route-id="@Model.Id" class="btn btn-warning">Edytuj</a>
+<a asp-action="Delete" asp-route-id="@Model.Id" class="btn btn-danger">Usuń</a>

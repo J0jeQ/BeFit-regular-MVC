@@ -1,0 +1,28 @@
+@model IEnumerable<dynamic>
+
+<h2>Statystyki ćwiczeń (ostatnie 4 tygodnie)</h2>
+
+@if (!Model.Any())
+{
+    <p>Brak wykonanych ćwiczeń w ciągu ostatnich 4 tygodni.</p>
+}
+else
+{
+    <table class="table table-striped">
+        <thead>
+        <tr>
+            <th>Ćwiczenie</th>
+            <th>Liczba wykonanych</th>
+        </tr>
+        </thead>
+        <tbody>
+        @foreach (var stat in Model)
+        {
+            <tr>
+                <td>@stat.Name</td>
+                <td>@stat.Count</td>
+            </tr>
+        }
+        </tbody>
+    </table>
+}

@@ -3,6 +3,13 @@
 }
 
 <div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+    <h1 class="display-4">Witaj w BeFit!</h1>
+    <p>Wybierz sekcję, aby zarządzać swoimi treningami:</p>
+
+    <ul class="list-group">
+        <li class="list-group-item"><a asp-controller="ExerciseTypes" asp-action="Index">Typy ćwiczeń</a></li>
+        <li class="list-group-item"><a asp-controller="WorkoutSessions" asp-action="Index">Twoje sesje treningowe</a></li>
+        <li class="list-group-item"><a asp-controller="WorkoutExercises" asp-action="Index">Ćwiczenia w sesjach</a></li>
+        <li class="list-group-item"><a asp-controller="Statistics" asp-action="Index">Statystyki ćwiczeń</a></li>
+    </ul>
 </div>
